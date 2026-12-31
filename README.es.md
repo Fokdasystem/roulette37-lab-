@@ -6,7 +6,7 @@
 
 Crea estrategias de ruleta europea sin escribir código. Compara la frecuencia de pérdidas y la caída máxima del saldo con distintas reglas.
 
-**RC31 sin conexión** · [Versiones](https://github.com/Fokdasystem/roulette37-lab-/releases) · [Instalación y SHA-256](RC31.md) · Android 9 o superior · Inglés, español y ruso · Gratis, sin anuncios ni registro.
+**[Descargar APK · 1.83 MB](https://github.com/Fokdasystem/roulette37-lab-/releases/download/v1.0.0-rc31/R37L_RC31_DEVICE_20261231_023255.apk)** · **RC31 sin conexión** · [Versiones](https://github.com/Fokdasystem/roulette37-lab-/releases/tag/v1.0.0-rc31) · [Instalación y SHA-256](RC31.md) · Android 9 o superior · Inglés, español y ruso · Gratis, sin anuncios ni registro.
 
 <p align="center"><img src="media/04-template.jpg" width="30%" alt="Template"> <img src="media/01-flow.jpg" width="30%" alt="Strategy map"> <img src="media/02-results.jpg" width="30%" alt="Results"></p>
 
