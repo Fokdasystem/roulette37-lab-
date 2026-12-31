@@ -6,7 +6,7 @@
 
 Создайте стратегию европейской рулетки без программирования. Сравните, как часто разные правила приводят к убытку и насколько падает баланс относительно достигнутого максимума.
 
-**Готовим офлайн-бету RC31.** APK пока недоступен. Подписанный файл и контрольная сумма SHA-256 появятся в [Releases](https://github.com/Fokdasystem/roulette37-lab-/releases). Android 9 и выше · Английский, испанский и русский · Бесплатно, без рекламы и регистрации.
+**RC31 Offline** · [Выпуски](https://github.com/Fokdasystem/roulette37-lab-/releases) · [Установка и SHA-256](RC31.md) · Android 9 и выше · Английский, испанский и русский · Бесплатно, без рекламы и регистрации.
 
 <p align="center"><img src="media/04-template.jpg" width="30%" alt="Template"> <img src="media/01-flow.jpg" width="30%" alt="Strategy map"> <img src="media/02-results.jpg" width="30%" alt="Results"></p>
 

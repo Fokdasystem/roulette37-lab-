@@ -6,7 +6,7 @@
 
 Build a European roulette strategy visually. Compare how often two rules lead to a loss and how far the balance falls before it recovers.
 
-**RC31 offline beta in preparation.** The APK is not available yet. The signed build and its SHA-256 checksum will appear in [Releases](https://github.com/Fokdasystem/roulette37-lab-/releases). Android 9+ · English, Spanish, Russian · Free · No ads or account required.
+**RC31 Offline** · [Releases](https://github.com/Fokdasystem/roulette37-lab-/releases) · [Installation & SHA-256](RC31.md) · Android 9+ · English, Spanish, Russian · Free · No ads or account required.
 
 <p align="center"><img src="media/04-template.jpg" width="30%" alt="Template"> <img src="media/01-flow.jpg" width="30%" alt="Strategy map"> <img src="media/02-results.jpg" width="30%" alt="Results"></p>
 
